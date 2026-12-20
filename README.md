@@ -19,7 +19,7 @@
 <br/>
 
 [![Build](https://img.shields.io/github/actions/workflow/status/uncat2310/aliyun-cdt-traffic-guard/docker-publish.yml?branch=main&style=flat-square&label=Build)](https://github.com/uncat2310/aliyun-cdt-traffic-guard/actions)
-[![License](https://img.shields.io/github/license/uncat2310/aliyun-cdt-traffic-guard?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg?style=flat-square)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/uncat2310/aliyun-cdt-traffic-guard?style=flat-square)](https://github.com/uncat2310/aliyun-cdt-traffic-guard/stargazers)
 [![Docker](https://img.shields.io/badge/Docker-GHCR-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/uncat2310/aliyun-cdt-traffic-guard/pkgs/container/aliyun-cdt-traffic-guard)
 
@@ -411,6 +411,6 @@ Node.js 20+ · React 19 · Vite · SSR-Lite · Playwright · Docker · GitHub Co
 
 <div align="center">
 
-[MIT License](LICENSE)
+本项目的原创部分采用 [MITNC-1.0](LICENSE)。mintoneko 在 PR #1、#2、#3 中的贡献保留原 MIT 许可。
 
 </div>
